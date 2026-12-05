@@ -1,0 +1,36 @@
+{
+  "model": "logistic_regression",
+  "dataset": "Fashion-MNIST",
+  "config": "sklearn LogisticRegression(max_iter=1000), pozostale parametry domyslne; trening 54000, walidacja 6000, test 10000",
+  "source": "Wartosci odczytane ze zrzutow ekranu z Google Colab (brak pliku wynikowego): log z wynikami i macierz pomylek. Wiersze macierzy sumuja sie do 1000, a przekatna daje 8420 = 84,20%.",
+  "parameters": 7850,
+  "parameters_note": "obliczone z architektury: 784*10 wag + 10 wyrazow wolnych",
+  "val_accuracy": 0.8613,
+  "test_accuracy": 0.842,
+  "fit_time_s": 279.51,
+  "environment": "Google Colab",
+  "per_class_accuracy": {
+    "T-shirt/top": 0.804,
+    "Trouser": 0.958,
+    "Pullover": 0.74,
+    "Dress": 0.855,
+    "Coat": 0.754,
+    "Sandal": 0.927,
+    "Shirt": 0.566,
+    "Sneaker": 0.933,
+    "Bag": 0.935,
+    "Ankle boot": 0.948
+  },
+  "confusion_matrix": [
+    [804, 3, 14, 52, 4, 3, 108, 0, 12, 0],
+    [4, 958, 4, 24, 6, 0, 2, 0, 2, 0],
+    [26, 5, 740, 9, 124, 0, 83, 1, 12, 0],
+    [28, 15, 20, 855, 32, 0, 39, 0, 11, 0],
+    [1, 2, 122, 36, 754, 0, 78, 0, 7, 0],
+    [1, 0, 0, 1, 0, 927, 0, 45, 5, 21],
+    [139, 2, 121, 45, 105, 0, 566, 0, 22, 0],
+    [0, 0, 0, 0, 0, 35, 0, 933, 0, 32],
+    [8, 1, 9, 13, 2, 5, 21, 6, 935, 0],
+    [0, 1, 0, 0, 0, 14, 1, 36, 0, 948]
+  ]
+}

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Dane pobierane automatycznie przez torchvision / Keras
+data/FashionMNIST/
+
+# Wagi modeli (do odtworzenia uruchomieniem notebooka)
+*.keras
+
+# Pliki pomocnicze LaTeX
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+
+# System
+.DS_Store
+Thumbs.db

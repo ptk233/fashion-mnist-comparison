@@ -1,0 +1,7 @@
+numpy
+matplotlib
+seaborn
+scikit-learn
+torch
+torchvision
+tensorflow==2.21.0  # wersja użyta w ponownym uruchomieniu CNN (results/cnn/*.json)

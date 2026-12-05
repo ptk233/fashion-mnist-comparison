@@ -1,0 +1,10 @@
+model,wariant,accuracy_walidacja_%,accuracy_test_%,parametry,czas_s,warunki_czasu,zrodlo
+regresja logistyczna,bazowa,86.13,84.2,7850,279.51,Colab / fit,results/logistic_regression/lr_results_from_screenshots.json
+mlp,mlp_256_s42,89.97,88.39,203530,8.93,cpu / tylko trening,results/mlp_mobilenet/mlp_256_s42.json
+mlp,mlp_256-128_s42,89.98,88.77,235146,11.13,cpu / tylko trening,results/mlp_mobilenet/mlp_256-128_s42.json
+mlp,mlp_512-256-128_s42,90.08,88.84,567434,20.40,cpu / tylko trening,results/mlp_mobilenet/mlp_512-256-128_s42.json
+mobilenet,mobilenetv2_scratch_32px_s42,91.02,90.00,2236682,787.45,mps / tylko trening,results/mlp_mobilenet/mobilenetv2_scratch_32px_s42.json
+mobilenet,mobilenetv2_pretrained_32px_s42,93.75,93.02,2236682,694.23,mps / tylko trening,results/mlp_mobilenet/mobilenetv2_pretrained_32px_s42.json
+CNN,CNN 32/64,91.63,90.67,225034,669.39,CPU x86_64 / fit z walidacja (TensorFlow 2.21.0),results/cnn/cnn_baseline_results.json
+CNN,CNN 32/64 + Dropout 0.3,92.05,91.05,225034,709.34,CPU x86_64 / fit z walidacja (TensorFlow 2.21.0),results/cnn/cnn_dropout_results.json
+CNN,CNN 64/128 + Dropout 0.3,92.78,91.42,485514,1540.20,CPU x86_64 / fit z walidacja (TensorFlow 2.21.0),results/cnn/cnn_larger_results.json
