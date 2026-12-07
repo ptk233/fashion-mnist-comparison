@@ -117,7 +117,7 @@
         {\large Prowadzący: dr Andrzej Rusiecki \par}
 
         \vfill
-        30 listopada 2026 r.
+        8 grudnia 2026 r.
 
     \end{center}
 \end{titlepage}
@@ -238,6 +238,9 @@ co dla $N=10\,000$ i dokładności 0,84--0,93 daje połowę 95\% przedziału
 ufności równą około 0,5--0,7 punktu procentowego (p.p.). Jest to oszacowanie
 wyłącznie niepewności wynikającej ze skończonego zbioru testowego; nie
 uwzględnia zmienności między uruchomieniami (każdy wariant uczono jednokrotnie).
+Przedziały ufności mają charakter wyłącznie orientacyjny i nie potwierdzają
+istotności statystycznej różnic między modelami, ponieważ wszystkie modele
+oceniano na tych samych obrazach testowych.
 
 \section{Opis modeli}
 
@@ -398,7 +401,7 @@ def build_mobilenet(img_size, pretrained):
 
 Kod, wyniki, dokumentację i materiały prezentacyjne gromadzono
 w repozytorium projektu. Adres repozytorium:
-\texttt{[adres repozytorium -- do uzupełnienia]}.
+\texttt{https://github.com/ptk233/fashion-mnist-comparison}.
 
 \begin{itemize}
     \item \texttt{logistic\_regression.py} -- regresja logistyczna
@@ -666,7 +669,9 @@ Pojedynczy wynik testowy ma niepewność około 0,5--0,7 p.p., a różnica dwóc
 niezależnych wyników około 0,8 p.p. Różnice większe od tej wartości
 (np. \emph{pretrained} wobec CNN, CNN wobec MLP i regresji logistycznej)
 są wyraźne na tle skończonego zbioru testowego, choć nie zbadano ich zmienności
-między uruchomieniami. Różnica między najlepszą CNN a MobileNetV2 uczonym od
+między uruchomieniami. Przedziały ufności mają przy tym charakter wyłącznie
+orientacyjny i nie potwierdzają istotności statystycznej różnic między modelami,
+ponieważ wszystkie modele testowano na tych samych obrazach. Różnica między najlepszą CNN a MobileNetV2 uczonym od
 zera wynosi 1,42 p.p. na korzyść CNN, jednak MobileNetV2 od zera miał
 najlepszą walidację w ostatniej epoce, więc nie osiągnął zbieżności; nie
 rozstrzyga to, która architektura jest lepsza przy pełnym wytrenowaniu.
